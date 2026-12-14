@@ -1,4 +1,4 @@
-# Carewell Clinic
+# Sample Clinic
 
 Vite and React clinic website prototype.
 
