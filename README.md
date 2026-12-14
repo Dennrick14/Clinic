@@ -9,11 +9,12 @@ Portal roles:
 - Staff: dashboard, customers, transactions, services, products, files.
 - Customer: main profile, transactions, files.
 
-Demo accounts:
-- Admin: admin@carewell.demo
-- Staff: staff@carewell.demo
-- Password: Carewell123!
-- Customer accounts are created by clinic staff.
+Demo accounts (all fictional placeholders):
+- Admin: admin@carewell.demo / Carewell123!
+- Staff: staff@carewell.demo / Carewell123!
+- Customer: customer@carewell.demo / Customer123!
+
+The customer login opens a fictional sample profile named Alex Sample. Staff can create additional sample customer profiles from the portal.
 
 Run locally with npm install and npm run dev.
 
