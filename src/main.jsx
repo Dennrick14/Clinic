@@ -1,6 +1,6 @@
 import React,{useEffect,useState} from 'react';
 import{createRoot}from'react-dom/client';
-import{Activity,ArrowRight,Check,ClipboardList,FileText,HeartPulse,Home,LogIn,LogOut,MapPin,Menu,Package,Plus,Search,ShieldCheck,Stethoscope,Upload,Users,X}from'lucide-react';
+import{Activity,ArrowRight,Check,ClipboardList,FileText,HeartPulse,Home as HomeIcon,LogIn,LogOut,MapPin,Menu,Package,Plus,Search,ShieldCheck,Stethoscope,Upload,Users,X}from'lucide-react';
 import'./styles.css';
 const today=()=>new Date().toISOString().slice(0,10),money=n=>new Intl.NumberFormat('en-PH',{style:'currency',currency:'PHP'}).format(Number(n||0));
 const initial={customers:[{id:'CUS-0001001',name:'Alex Sample',email:'customer@carewell.demo',phone:'+63 900 000 0000',birth:'1995-01-01',address:'Sample Street, Sample City',password:'Customer123!',created:'2026-12-01T09:00:00.000Z'}],services:[{id:'S1',name:'General Consultation',category:'Consultation',price:500,description:'Professional consultation and initial assessment.'},{id:'S2',name:'Complete Blood Count',category:'Laboratory',price:450,description:'Routine blood screening.'},{id:'S3',name:'Urinalysis',category:'Laboratory',price:250,description:'Routine urine examination.'}],products:[{id:'P1',name:'Paracetamol 500mg',category:'Medicine',price:5,stock:250,description:'Use as directed.'},{id:'P2',name:'Vitamin C',category:'Supplement',price:8,stock:120,description:'Vitamin supplement.'}],transactions:[],files:[]};
